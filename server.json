@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.IRL-MCPs/post-escrow-mcp",
+  "description": "Direct-publisher guest posts with 12-month live-link escrow",
+  "version": "1.0.0",
+  "websiteUrl": "https://postescrow.com",
+  "repository": {
+    "url": "https://github.com/IRL-MCPs/post-escrow-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://postescrow.com/mcp"
+    }
+  ]
+}
