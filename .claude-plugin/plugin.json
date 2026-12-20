@@ -1,0 +1,16 @@
+{
+  "name": "post-escrow",
+  "version": "1.0.0",
+  "description": "Commission editorial guest posts and dofollow backlinks on vetted direct publishers with live HTTP verification and 12-month live-link escrow.",
+  "author": {
+    "name": "IRL-MCPs"
+  },
+  "homepage": "https://postescrow.com",
+  "license": "MIT",
+  "mcpServers": {
+    "post-escrow": {
+      "type": "http",
+      "url": "https://postescrow.com/mcp"
+    }
+  }
+}
